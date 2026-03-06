@@ -120,6 +120,7 @@ public class StudentService implements StuServiceInterface {
 			}
 
 		} catch (NoSuchElementException nse) {
+			System.err.println("Error occured");
 			return "No Student available";
 		}
 		return totTime.toString();
