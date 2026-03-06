@@ -102,7 +102,7 @@ public class StudentService implements StuServiceInterface {
 			 * 
 			 * }
 			 */
-			if (log.getCheckOut() == null)
+			if (log != null && log.getCheckOut() == null)
 				return "You are already checked in!";
 
 			if (attn == null) {
